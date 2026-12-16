@@ -1,0 +1,4 @@
+{"id_multa": 9000009, "placa_hash": "a3849107", "fecha_hora": "2026-12-16 16:41:23", "sector_vial": "Maldonado", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 141.69, "valor_multa_usd": 138.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000010, "placa_hash": "fbb4089f", "fecha_hora": "2026-12-16 16:41:23", "sector_vial": "Maldonado", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 47.2, "valor_multa_usd": 46.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000011, "placa_hash": "164f535b", "fecha_hora": "2026-12-16 16:41:08", "sector_vial": "Ruta Viva", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 147.46, "valor_multa_usd": 138.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000012, "placa_hash": "74032b8e", "fecha_hora": "2026-12-16 16:41:18", "sector_vial": "Guayasamín", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 94.32, "valor_multa_usd": 46.0, "estado_pago": "Pendiente"}

@@ -1,0 +1,4 @@
+{"id_multa": 9000109, "placa_hash": "60406d2d", "fecha_hora": "2026-12-16 16:42:00", "sector_vial": "Guayasamín", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 156.49, "valor_multa_usd": 138.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000110, "placa_hash": "cc4b41d1", "fecha_hora": "2026-12-16 16:42:05", "sector_vial": "Mariscal Sucre", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 52.35, "valor_multa_usd": 46.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000111, "placa_hash": "7cc76233", "fecha_hora": "2026-12-16 16:42:05", "sector_vial": "10 de Agosto", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 88.49, "valor_multa_usd": 46.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000112, "placa_hash": "1977a990", "fecha_hora": "2026-12-16 16:42:05", "sector_vial": "10 de Agosto", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 76.88, "valor_multa_usd": 46.0, "estado_pago": "Pendiente"}

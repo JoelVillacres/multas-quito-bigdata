@@ -1,0 +1,3 @@
+{"id_multa": 9000071, "placa_hash": "1777285b", "fecha_hora": "2026-12-16 16:41:36", "sector_vial": "Simón Bolívar", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 104.02, "valor_multa_usd": 46.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000072, "placa_hash": "603d45ba", "fecha_hora": "2026-12-16 16:41:44", "sector_vial": "Ruta Viva", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 72.34, "valor_multa_usd": 46.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000073, "placa_hash": "4784d3ae", "fecha_hora": "2026-12-16 16:41:49", "sector_vial": "10 de Agosto", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 151.68, "valor_multa_usd": 138.0, "estado_pago": "Pendiente"}

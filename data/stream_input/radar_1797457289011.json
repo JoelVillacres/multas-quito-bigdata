@@ -1,0 +1,5 @@
+{"id_multa": 9000020, "placa_hash": "a797f937", "fecha_hora": "2026-12-16 16:41:29", "sector_vial": "Ruta Viva", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 50.53, "valor_multa_usd": 46.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000021, "placa_hash": "ed6968c0", "fecha_hora": "2026-12-16 16:41:29", "sector_vial": "Simón Bolívar", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 90.07, "valor_multa_usd": 46.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000022, "placa_hash": "7354003d", "fecha_hora": "2026-12-16 16:41:29", "sector_vial": "Guayasamín", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 146.35, "valor_multa_usd": 138.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000023, "placa_hash": "f18c2757", "fecha_hora": "2026-12-16 16:41:29", "sector_vial": "Guayasamín", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 67.84, "valor_multa_usd": 46.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000024, "placa_hash": "cca46eed", "fecha_hora": "2026-12-16 16:41:29", "sector_vial": "10 de Agosto", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 88.81, "valor_multa_usd": 46.0, "estado_pago": "Pendiente"}

@@ -1,0 +1,5 @@
+{"id_multa": 9000004, "placa_hash": "3d647f25", "fecha_hora": "2026-12-16 16:41:21", "sector_vial": "10 de Agosto", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 124.52, "valor_multa_usd": 138.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000005, "placa_hash": "32ada512", "fecha_hora": "2026-12-16 16:41:21", "sector_vial": "Ruta Viva", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 106.1, "valor_multa_usd": 46.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000006, "placa_hash": "a52c7a29", "fecha_hora": "2026-12-16 16:41:21", "sector_vial": "Mariscal Sucre", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 94.49, "valor_multa_usd": 46.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000007, "placa_hash": "505d7862", "fecha_hora": "2026-12-16 16:41:21", "sector_vial": "Mariscal Sucre", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 90.0, "valor_multa_usd": 46.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000008, "placa_hash": "629fa616", "fecha_hora": "2026-12-16 16:41:14", "sector_vial": "Ruta Viva", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 116.03, "valor_multa_usd": 138.0, "estado_pago": "Pendiente"}

@@ -1,0 +1,5 @@
+{"id_multa": 9000042, "placa_hash": "7e427514", "fecha_hora": "2026-12-16 16:41:39", "sector_vial": "Maldonado", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 150.64, "valor_multa_usd": 138.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000043, "placa_hash": "8d01f21b", "fecha_hora": "2026-12-16 16:41:39", "sector_vial": "Simón Bolívar", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 62.11, "valor_multa_usd": 46.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000044, "placa_hash": "996522ac", "fecha_hora": "2026-12-16 16:41:39", "sector_vial": "Mariscal Sucre", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 60.63, "valor_multa_usd": 46.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000045, "placa_hash": "7e57c1d4", "fecha_hora": "2026-12-16 16:41:39", "sector_vial": "Simón Bolívar", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 160.37, "valor_multa_usd": 138.0, "estado_pago": "Pendiente"}
+{"id_multa": 9000046, "placa_hash": "f602f8c5", "fecha_hora": "2026-12-16 16:41:39", "sector_vial": "Maldonado", "tipo_infraccion": "Exceso Velocidad", "velocidad_kmh": 141.68, "valor_multa_usd": 138.0, "estado_pago": "Pendiente"}
