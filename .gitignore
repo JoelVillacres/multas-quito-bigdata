@@ -1,0 +1,14 @@
+# Datos masivos y salidas locales
+data/raw/*.parquet
+data/quarantine/*.parquet
+data/curated/*.parquet
+data/streaming_alerts/*.parquet
+checkpoints/
+mongo_data/
+
+# Entornos y cache
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.log
